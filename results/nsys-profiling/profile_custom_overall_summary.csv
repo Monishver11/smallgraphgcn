@@ -1,0 +1,4 @@
+metric,value_ms
+Total Kernel Time,151.224476
+Total Memcpy Time,0.211749
+Kernel Launch Count,19470.0

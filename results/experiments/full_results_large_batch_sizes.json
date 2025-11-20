@@ -1,0 +1,704 @@
+[
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 4096,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 14.276709798177082,
+        "backward_ms": 9.566289876302084,
+        "forward_backward_ms": 23.84299967447917
+      },
+      "custom": {
+        "forward_ms": 4.8390205891927085,
+        "backward_ms": 13.912351481119792,
+        "forward_backward_ms": 18.751372070312502
+      },
+      "speedup": {
+        "forward": 2.950448429607981,
+        "backward": 0.6877752610134765,
+        "forward_backward": 1.2716445580896618
+      },
+      "std": {
+        "forward_speedup": 0.05879431066503644,
+        "backward_speedup": 0.0292066650648134,
+        "forward_backward_speedup": 0.016480431858033853
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 58504,
+        "total_edges": 117088,
+        "avg_nodes_per_graph": 14.283203125,
+        "avg_edges_per_graph": 28.5859375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T23:55:24.398376"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 4096,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 23.134406738281253,
+        "backward_ms": 15.926256510416664,
+        "forward_backward_ms": 39.06066324869792
+      },
+      "custom": {
+        "forward_ms": 7.71279541015625,
+        "backward_ms": 22.628134765625003,
+        "forward_backward_ms": 30.34093017578125
+      },
+      "speedup": {
+        "forward": 2.999746154820898,
+        "backward": 0.7039660504074713,
+        "forward_backward": 1.2873872527677581
+      },
+      "std": {
+        "forward_speedup": 0.01815768015747712,
+        "backward_speedup": 0.026308727237628133,
+        "forward_backward_speedup": 0.025624499493698067
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 58504,
+        "total_edges": 117088,
+        "avg_nodes_per_graph": 14.283203125,
+        "avg_edges_per_graph": 28.5859375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T23:57:24.975804"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 4096,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 33.3145703125,
+        "backward_ms": 22.15741373697917,
+        "forward_backward_ms": 55.47198404947917
+      },
+      "custom": {
+        "forward_ms": 10.638636067708333,
+        "backward_ms": 31.893948567708332,
+        "forward_backward_ms": 42.53258463541667
+      },
+      "speedup": {
+        "forward": 3.1322954331679482,
+        "backward": 0.6948198012829679,
+        "forward_backward": 1.3041310082173874
+      },
+      "std": {
+        "forward_speedup": 0.11227424701979934,
+        "backward_speedup": 0.015336011103214286,
+        "forward_backward_speedup": 0.017138718953322314
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 58504,
+        "total_edges": 117088,
+        "avg_nodes_per_graph": 14.283203125,
+        "avg_edges_per_graph": 28.5859375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T23:59:30.666480"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 8192,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 23.978011067708334,
+        "backward_ms": 19.999013671875,
+        "forward_backward_ms": 43.977024739583335
+      },
+      "custom": {
+        "forward_ms": 9.552738444010417,
+        "backward_ms": 28.245333658854165,
+        "forward_backward_ms": 37.79807210286458
+      },
+      "speedup": {
+        "forward": 2.5102007136736346,
+        "backward": 0.7080629846111668,
+        "forward_backward": 1.1634752691338381
+      },
+      "std": {
+        "forward_speedup": 0.02083261510158359,
+        "backward_speedup": 0.025542591525075202,
+        "forward_backward_speedup": 0.015954838129330694
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 127137,
+        "total_edges": 253584,
+        "avg_nodes_per_graph": 15.5196533203125,
+        "avg_edges_per_graph": 30.955078125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:01:32.072760"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 8192,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 39.363536783854165,
+        "backward_ms": 32.22305338541667,
+        "forward_backward_ms": 71.58659016927083
+      },
+      "custom": {
+        "forward_ms": 15.342530924479165,
+        "backward_ms": 47.67920735677083,
+        "forward_backward_ms": 63.02173828125
+      },
+      "speedup": {
+        "forward": 2.5657297198186573,
+        "backward": 0.6758327727067491,
+        "forward_backward": 1.1358936504442052
+      },
+      "std": {
+        "forward_speedup": 0.012171970506166974,
+        "backward_speedup": 0.009868542026593423,
+        "forward_backward_speedup": 0.007278390618583981
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 127137,
+        "total_edges": 253584,
+        "avg_nodes_per_graph": 15.5196533203125,
+        "avg_edges_per_graph": 30.955078125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:03:47.178841"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 8192,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 56.21847493489583,
+        "backward_ms": 44.18847819010417,
+        "forward_backward_ms": 100.40695312500002
+      },
+      "custom": {
+        "forward_ms": 21.22082275390625,
+        "backward_ms": 67.07324951171874,
+        "forward_backward_ms": 88.294072265625
+      },
+      "speedup": {
+        "forward": 2.6492685673881393,
+        "backward": 0.6588082700114151,
+        "forward_backward": 1.137189792906999
+      },
+      "std": {
+        "forward_speedup": 0.05775297841031038,
+        "backward_speedup": 0.007466684055978431,
+        "forward_backward_speedup": 0.007990814938519357
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 127137,
+        "total_edges": 253584,
+        "avg_nodes_per_graph": 15.5196533203125,
+        "avg_edges_per_graph": 30.955078125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:06:12.326738"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 16384,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 43.85885579427083,
+        "backward_ms": 39.33089029947917,
+        "forward_backward_ms": 83.18974609375
+      },
+      "custom": {
+        "forward_ms": 18.60908406575521,
+        "backward_ms": 58.21402465820313,
+        "forward_backward_ms": 76.82310872395833
+      },
+      "speedup": {
+        "forward": 2.356911161948837,
+        "backward": 0.6756252527595071,
+        "forward_backward": 1.0828740625250937
+      },
+      "std": {
+        "forward_speedup": 0.00941778417138867,
+        "backward_speedup": 0.0009496859974839234,
+        "forward_backward_speedup": 0.00019320884609746897
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 266581,
+        "total_edges": 535784,
+        "avg_nodes_per_graph": 16.27081298828125,
+        "avg_edges_per_graph": 32.70166015625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:08:29.084836"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 16384,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 74.00835611979166,
+        "backward_ms": 65.87919921875,
+        "forward_backward_ms": 139.88755533854166
+      },
+      "custom": {
+        "forward_ms": 31.1417724609375,
+        "backward_ms": 98.79523274739581,
+        "forward_backward_ms": 129.93700520833332
+      },
+      "speedup": {
+        "forward": 2.3764571660429827,
+        "backward": 0.6668239670120343,
+        "forward_backward": 1.0765778349670394
+      },
+      "std": {
+        "forward_speedup": 0.02252389215686037,
+        "backward_speedup": 0.005983057402818119,
+        "forward_backward_speedup": 0.00647630950684011
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 266581,
+        "total_edges": 535784,
+        "avg_nodes_per_graph": 16.27081298828125,
+        "avg_edges_per_graph": 32.70166015625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:11:23.448582"
+  },
+  {
+    "config": {
+      "dataset": "qm9",
+      "batch_size": 16384,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 102.81611328125,
+        "backward_ms": 90.9483072916667,
+        "forward_backward_ms": 193.7644205729167
+      },
+      "custom": {
+        "forward_ms": 43.41729817708333,
+        "backward_ms": 139.18382161458337,
+        "forward_backward_ms": 182.60111979166666
+      },
+      "speedup": {
+        "forward": 2.368095811626261,
+        "backward": 0.6534413994894881,
+        "forward_backward": 1.061135082869798
+      },
+      "std": {
+        "forward_speedup": 0.010050706261878569,
+        "backward_speedup": 0.0016981214099250268,
+        "forward_backward_speedup": 0.0012380131310595162
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 266581,
+        "total_edges": 535784,
+        "avg_nodes_per_graph": 16.27081298828125,
+        "avg_edges_per_graph": 32.70166015625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:14:41.400176"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 4096,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 19.59535929361979,
+        "backward_ms": 15.383545328776043,
+        "forward_backward_ms": 34.97890462239583
+      },
+      "custom": {
+        "forward_ms": 7.600250854492188,
+        "backward_ms": 22.52987040201823,
+        "forward_backward_ms": 30.130121256510417
+      },
+      "speedup": {
+        "forward": 2.5782930679687426,
+        "backward": 0.6828593856334709,
+        "forward_backward": 1.1609488574614295
+      },
+      "std": {
+        "forward_speedup": 0.013839462481527055,
+        "backward_speedup": 0.015170734155501388,
+        "forward_backward_speedup": 0.011731722556587052
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 95186,
+        "total_edges": 204778,
+        "avg_nodes_per_graph": 23.23876953125,
+        "avg_edges_per_graph": 49.99462890625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:17:28.797146"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 4096,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 32.89064778645833,
+        "backward_ms": 25.1217041015625,
+        "forward_backward_ms": 58.01235188802084
+      },
+      "custom": {
+        "forward_ms": 12.158476969401042,
+        "backward_ms": 37.523879801432294,
+        "forward_backward_ms": 49.68235677083334
+      },
+      "speedup": {
+        "forward": 2.7052108692166374,
+        "backward": 0.6694777348947331,
+        "forward_backward": 1.1676627653152385
+      },
+      "std": {
+        "forward_speedup": 0.0276328926953216,
+        "backward_speedup": 0.01012300184728445,
+        "forward_backward_speedup": 0.0011841788688019008
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 95186,
+        "total_edges": 204778,
+        "avg_nodes_per_graph": 23.23876953125,
+        "avg_edges_per_graph": 49.99462890625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:20:32.091193"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 4096,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 45.68397786458333,
+        "backward_ms": 35.02950358072917,
+        "forward_backward_ms": 80.7134814453125
+      },
+      "custom": {
+        "forward_ms": 16.705911458333333,
+        "backward_ms": 52.565667317708325,
+        "forward_backward_ms": 69.27157877604166
+      },
+      "speedup": {
+        "forward": 2.7345868062412086,
+        "backward": 0.6663910626970421,
+        "forward_backward": 1.1651682887811934
+      },
+      "std": {
+        "forward_speedup": 0.025340103020146214,
+        "backward_speedup": 0.003514937614587535,
+        "forward_backward_speedup": 0.005767880528377518
+      },
+      "batch_info": {
+        "num_graphs": 4096,
+        "total_nodes": 95186,
+        "total_edges": 204778,
+        "avg_nodes_per_graph": 23.23876953125,
+        "avg_edges_per_graph": 49.99462890625
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:23:54.707187"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 8192,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 33.21344075520833,
+        "backward_ms": 29.312307942708333,
+        "forward_backward_ms": 62.52574869791667
+      },
+      "custom": {
+        "forward_ms": 14.142764485677082,
+        "backward_ms": 44.094901529947926,
+        "forward_backward_ms": 58.237666015625
+      },
+      "speedup": {
+        "forward": 2.3484728072251695,
+        "backward": 0.6647572231689894,
+        "forward_backward": 1.0736303638926852
+      },
+      "std": {
+        "forward_speedup": 0.011514988472934777,
+        "backward_speedup": 0.0038748603678962056,
+        "forward_backward_speedup": 0.002389277168945989
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 189876,
+        "total_edges": 408526,
+        "avg_nodes_per_graph": 23.17822265625,
+        "avg_edges_per_graph": 49.868896484375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:26:48.276709"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 8192,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 55.289555664062505,
+        "backward_ms": 48.55865397135417,
+        "forward_backward_ms": 103.84820963541667
+      },
+      "custom": {
+        "forward_ms": 23.1034130859375,
+        "backward_ms": 73.55279134114583,
+        "forward_backward_ms": 96.65620442708332
+      },
+      "speedup": {
+        "forward": 2.3931320082354417,
+        "backward": 0.6601856543074098,
+        "forward_backward": 1.0744053198264452
+      },
+      "std": {
+        "forward_speedup": 0.007121809016065342,
+        "backward_speedup": 0.003364048663176462,
+        "forward_backward_speedup": 0.002165610466582718
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 189876,
+        "total_edges": 408526,
+        "avg_nodes_per_graph": 23.17822265625,
+        "avg_edges_per_graph": 49.868896484375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:30:03.658537"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 8192,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 77.0929248046875,
+        "backward_ms": 67.9422119140625,
+        "forward_backward_ms": 145.03513671875
+      },
+      "custom": {
+        "forward_ms": 32.12607503255209,
+        "backward_ms": 102.98156494140625,
+        "forward_backward_ms": 135.10763997395833
+      },
+      "speedup": {
+        "forward": 2.399775164156921,
+        "backward": 0.6597487837971445,
+        "forward_backward": 1.073474207807065
+      },
+      "std": {
+        "forward_speedup": 0.02309558708969832,
+        "backward_speedup": 0.011626479328311519,
+        "forward_backward_speedup": 0.004463801587085359
+      },
+      "batch_info": {
+        "num_graphs": 8192,
+        "total_nodes": 189876,
+        "total_edges": 408526,
+        "avg_nodes_per_graph": 23.17822265625,
+        "avg_edges_per_graph": 49.868896484375
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:33:37.693753"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 16384,
+      "num_layers": 12,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 63.475589192708334,
+        "backward_ms": 57.137884114583336,
+        "forward_backward_ms": 120.61347330729166
+      },
+      "custom": {
+        "forward_ms": 27.50403238932292,
+        "backward_ms": 87.24197021484376,
+        "forward_backward_ms": 114.74600260416666
+      },
+      "speedup": {
+        "forward": 2.3078643239609815,
+        "backward": 0.6549379697800578,
+        "forward_backward": 1.0511358098747712
+      },
+      "std": {
+        "forward_speedup": 0.0009754930032132827,
+        "backward_speedup": 0.0025939673810004313,
+        "forward_backward_speedup": 0.002618252289471146
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 379729,
+        "total_edges": 817186,
+        "avg_nodes_per_graph": 23.17681884765625,
+        "avg_edges_per_graph": 49.8770751953125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:37:03.382892"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 16384,
+      "num_layers": 20,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 105.697158203125,
+        "backward_ms": 95.57799153645834,
+        "forward_backward_ms": 201.27514973958333
+      },
+      "custom": {
+        "forward_ms": 45.46269856770834,
+        "backward_ms": 145.61952799479167,
+        "forward_backward_ms": 191.08222656249998
+      },
+      "speedup": {
+        "forward": 2.324924146471688,
+        "backward": 0.6563535185170992,
+        "forward_backward": 1.0533424240505402
+      },
+      "std": {
+        "forward_speedup": 0.006678804754049793,
+        "backward_speedup": 0.0032530308686845298,
+        "forward_backward_speedup": 0.003653353043752331
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 379729,
+        "total_edges": 817186,
+        "avg_nodes_per_graph": 23.17681884765625,
+        "avg_edges_per_graph": 49.8770751953125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:41:17.678154"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 16384,
+      "num_layers": 28,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 148.30561848958334,
+        "backward_ms": 133.5668359375,
+        "forward_backward_ms": 281.87245442708337
+      },
+      "custom": {
+        "forward_ms": 63.40271484375,
+        "backward_ms": 204.25652994791668,
+        "forward_backward_ms": 267.65924479166665
+      },
+      "speedup": {
+        "forward": 2.339098105618659,
+        "backward": 0.6539170938158151,
+        "forward_backward": 1.0531011537015356
+      },
+      "std": {
+        "forward_speedup": 0.0035827461409927556,
+        "backward_speedup": 0.0005464855021416994,
+        "forward_backward_speedup": 0.0017335592474811284
+      },
+      "batch_info": {
+        "num_graphs": 16384,
+        "total_nodes": 379729,
+        "total_edges": 817186,
+        "avg_nodes_per_graph": 23.17681884765625,
+        "avg_edges_per_graph": 49.8770751953125
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-20T00:46:21.133142"
+  }
+]

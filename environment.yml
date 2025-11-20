@@ -1,0 +1,18 @@
+name: gcn_small_graphs
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch::pytorch=2.1.0
+  - pytorch::pytorch-cuda=12.1
+  - nvidia::cuda-toolkit=12.1
+  - conda-forge::gcc_linux-64=12.4.0
+  - conda-forge::gxx_linux-64=12.4.0
+  - numpy=1.24
+  - matplotlib=3.7
+  - tqdm=4.65
+  - pip=23.0
+  - pip:
+    - pybind11==2.11.1

@@ -1,0 +1,78 @@
+====================================================================================================
+GCN KERNEL PERFORMANCE EXPERIMENT RESULTS
+Custom CUDA Kernel vs PyG GCNConv
+Generated: 2025-11-19 11:36:54
+====================================================================================================
+
+
+====================================================================================================
+DATASET: ZINC
+====================================================================================================
+
+Batch    Layers   Hidden   Fwd        Bwd        Total      PyG(ms)      Custom(ms)  
+----------------------------------------------------------------------------------------------------
+128      3        32       2.17x      1.10x      1.49x      8.47         5.71        
+128      3        64       2.85x      0.81x      1.54x      5.58         3.62        
+128      8        32       4.36x      0.39x      1.07x      13.55        13.33       
+128      8        64       4.68x      0.40x      1.10x      13.67        13.17       
+128      16       32       7.33x      0.36x      0.98x      27.86        28.53       
+128      16       64       5.14x      0.81x      1.31x      39.48        30.04       
+256      3        32       2.98x      0.70x      1.46x      5.78         3.96        
+256      3        64       2.91x      0.81x      1.58x      5.69         3.59        
+256      8        32       5.27x      0.59x      1.51x      13.69        9.27        
+256      8        64       5.32x      0.42x      1.13x      13.46        13.00       
+256      16       32       7.12x      0.39x      1.03x      27.80        27.31       
+256      16       64       6.55x      0.39x      1.02x      27.96        27.68       
+
+
+====================================================================================================
+TOP 10 CONFIGURATIONS BY FORWARD SPEEDUP
+====================================================================================================
+
+1. ZINC | batch=128, layers=16, hidden=32 | Forward: 7.33x, Total: 0.98x
+2. ZINC | batch=256, layers=16, hidden=32 | Forward: 7.12x, Total: 1.03x
+3. ZINC | batch=256, layers=16, hidden=64 | Forward: 6.55x, Total: 1.02x
+4. ZINC | batch=256, layers=8, hidden=64 | Forward: 5.32x, Total: 1.13x
+5. ZINC | batch=256, layers=8, hidden=32 | Forward: 5.27x, Total: 1.51x
+6. ZINC | batch=128, layers=16, hidden=64 | Forward: 5.14x, Total: 1.31x
+7. ZINC | batch=128, layers=8, hidden=64 | Forward: 4.68x, Total: 1.10x
+8. ZINC | batch=128, layers=8, hidden=32 | Forward: 4.36x, Total: 1.07x
+9. ZINC | batch=256, layers=3, hidden=32 | Forward: 2.98x, Total: 1.46x
+10. ZINC | batch=256, layers=3, hidden=64 | Forward: 2.91x, Total: 1.58x
+
+====================================================================================================
+TOP 10 CONFIGURATIONS BY TOTAL SPEEDUP
+====================================================================================================
+
+1. ZINC | batch=256, layers=3, hidden=64 | Forward: 2.91x, Total: 1.58x
+2. ZINC | batch=128, layers=3, hidden=64 | Forward: 2.85x, Total: 1.54x
+3. ZINC | batch=256, layers=8, hidden=32 | Forward: 5.27x, Total: 1.51x
+4. ZINC | batch=128, layers=3, hidden=32 | Forward: 2.17x, Total: 1.49x
+5. ZINC | batch=256, layers=3, hidden=32 | Forward: 2.98x, Total: 1.46x
+6. ZINC | batch=128, layers=16, hidden=64 | Forward: 5.14x, Total: 1.31x
+7. ZINC | batch=256, layers=8, hidden=64 | Forward: 5.32x, Total: 1.13x
+8. ZINC | batch=128, layers=8, hidden=64 | Forward: 4.68x, Total: 1.10x
+9. ZINC | batch=128, layers=8, hidden=32 | Forward: 4.36x, Total: 1.07x
+10. ZINC | batch=256, layers=16, hidden=32 | Forward: 7.12x, Total: 1.03x
+
+====================================================================================================
+CONFIGURATIONS WHERE CUSTOM KERNEL IS SLOWER (1 total)
+====================================================================================================
+
+  ZINC | batch=128, layers=16, hidden=32 | Total: 0.98x
+
+====================================================================================================
+SUMMARY STATISTICS
+====================================================================================================
+
+Total configurations tested: 12
+Average total speedup: 1.27x
+Median total speedup: 1.22x
+Max total speedup: 1.58x
+Min total speedup: 0.98x
+Configs where custom is faster: 11
+Configs where custom is slower: 1
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

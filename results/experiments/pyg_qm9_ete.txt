@@ -1,0 +1,60 @@
+================================================================================
+GCN Training on Small Molecular Graphs
+================================================================================
+Dataset: qm9
+Device: cuda
+Using custom kernel: False
+Hidden dim: 32
+Num layers: 8
+Batch size: 4096
+Learning rate: 0.001
+Epochs: 100
+================================================================================
+
+Loading QM9 dataset...
+Loading QM9 dataset from ./data...
+Loaded 130831 molecules from QM9
+Train: 104664, Val: 13083, Test: 13084
+
+Creating model...
+Number of trainable parameters: 7,809
+Batch.x shape: torch.Size([73899, 11])
+Data features: 11
+Model conv[0] weight shape: torch.Size([32, 11])
+
+Starting training for 100 epochs...
+Device: cuda
+Model: GCN
+Using custom kernel: False
+--------------------------------------------------------------------------------
+Epoch   1/100 | Train Loss: 126181385.2308 | Train MAE: 11180.4395 | Val Loss: 126140656.0000 | Val MAE: 11177.9253 | Time: 193.10s
+Epoch  10/100 | Train Loss: 1730092.7452 | Train MAE: 1024.3856 | Val Loss: 906894.9844 | Val MAE: 730.4083 | Time: 9.38s
+Epoch  20/100 | Train Loss: 1394575.3798 | Train MAE: 916.9047 | Val Loss: 784918.8906 | Val MAE: 708.7843 | Time: 9.12s
+Epoch  30/100 | Train Loss: 1157983.9952 | Train MAE: 821.7610 | Val Loss: 677682.6562 | Val MAE: 709.8176 | Time: 8.84s
+Epoch  40/100 | Train Loss: 1083449.3798 | Train MAE: 788.5087 | Val Loss: 752783.9219 | Val MAE: 775.0686 | Time: 8.79s
+Epoch  50/100 | Train Loss: 1030249.3966 | Train MAE: 767.9202 | Val Loss: 913101.8281 | Val MAE: 871.2354 | Time: 10.26s
+Epoch  60/100 | Train Loss: 989923.7668 | Train MAE: 751.1046 | Val Loss: 877701.4219 | Val MAE: 853.4693 | Time: 9.36s
+Epoch  70/100 | Train Loss: 966758.5481 | Train MAE: 738.2032 | Val Loss: 1057321.7812 | Val MAE: 942.5462 | Time: 9.65s
+Epoch  80/100 | Train Loss: 942005.6082 | Train MAE: 727.4109 | Val Loss: 905369.8594 | Val MAE: 870.3339 | Time: 9.87s
+Epoch  90/100 | Train Loss: 920410.3413 | Train MAE: 715.7888 | Val Loss: 1181258.5938 | Val MAE: 996.7582 | Time: 8.64s
+Epoch 100/100 | Train Loss: 903654.4375 | Train MAE: 710.4450 | Val Loss: 891170.2656 | Val MAE: 860.8594 | Time: 8.98s
+--------------------------------------------------------------------------------
+Training completed!
+Best validation loss: 630893.5938 (epoch 27)
+
+================================================================================
+Evaluating on test set...
+Test Loss: 858290.7656
+Test MAE: 853.1166
+================================================================================
+
+Training curves saved to training_curves_qm9.png
+
+================================================================================
+Running forward pass benchmark...
+Average forward pass time: 25.804 ms
+================================================================================
+
+Max GPU memory allocated: 276.67 MB
+
+Training complete!

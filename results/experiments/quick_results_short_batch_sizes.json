@@ -1,0 +1,470 @@
+[
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 3,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 3.743996175130208,
+        "backward_ms": 4.724954630533855,
+        "forward_backward_ms": 8.468950805664063
+      },
+      "custom": {
+        "forward_ms": 2.1340516153971354,
+        "backward_ms": 3.5744482421875006,
+        "forward_backward_ms": 5.708499857584635
+      },
+      "speedup": {
+        "forward": 2.165453558981381,
+        "backward": 1.1012247936382653,
+        "forward_backward": 1.4860165014192095
+      },
+      "std": {
+        "forward_speedup": 0.8192307635623327,
+        "backward_speedup": 0.46723549145465776,
+        "forward_backward_speedup": 0.06281428953349331
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:33:23.194983"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 3,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 3.698251037597656,
+        "backward_ms": 1.877737325032552,
+        "forward_backward_ms": 5.575988362630208
+      },
+      "custom": {
+        "forward_ms": 1.298022206624349,
+        "backward_ms": 2.3227537536621097,
+        "forward_backward_ms": 3.6207759602864584
+      },
+      "speedup": {
+        "forward": 2.849992661732746,
+        "backward": 0.8086319127042167,
+        "forward_backward": 1.5400738498858004
+      },
+      "std": {
+        "forward_speedup": 0.04550823694048869,
+        "backward_speedup": 0.012531372134021657,
+        "forward_backward_speedup": 0.010792427565083692
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:33:36.594853"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 8,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 9.445048421223959,
+        "backward_ms": 4.102952880859375,
+        "forward_backward_ms": 13.548001302083334
+      },
+      "custom": {
+        "forward_ms": 2.3674314880371092,
+        "backward_ms": 10.96713801066081,
+        "forward_backward_ms": 13.334569498697917
+      },
+      "speedup": {
+        "forward": 4.3577146978174754,
+        "backward": 0.39056775981891345,
+        "forward_backward": 1.0689241254410131
+      },
+      "std": {
+        "forward_speedup": 1.1942474835835004,
+        "backward_speedup": 0.07881705148620748,
+        "forward_backward_speedup": 0.2389816366355185
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:33:54.052106"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 8,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 9.4851708984375,
+        "backward_ms": 4.185550130208333,
+        "forward_backward_ms": 13.670721028645834
+      },
+      "custom": {
+        "forward_ms": 2.0649779256184897,
+        "backward_ms": 11.105321553548174,
+        "forward_backward_ms": 13.170299479166665
+      },
+      "speedup": {
+        "forward": 4.680558779284001,
+        "backward": 0.4043640050761654,
+        "forward_backward": 1.1011520440867109
+      },
+      "std": {
+        "forward_speedup": 0.6094677540830791,
+        "backward_speedup": 0.10256068186951554,
+        "forward_backward_speedup": 0.2573857255912151
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:34:12.233012"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 16,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 18.589007161458333,
+        "backward_ms": 9.273977864583335,
+        "forward_backward_ms": 27.862985026041667
+      },
+      "custom": {
+        "forward_ms": 2.5636028544108074,
+        "backward_ms": 25.962975921630857,
+        "forward_backward_ms": 28.526578776041664
+      },
+      "speedup": {
+        "forward": 7.331091230827282,
+        "backward": 0.3576545195550614,
+        "forward_backward": 0.9776787021243639
+      },
+      "std": {
+        "forward_speedup": 0.7193974475202066,
+        "backward_speedup": 0.01603640252694082,
+        "forward_backward_speedup": 0.030902521654502194
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:34:36.605678"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 128,
+      "num_layers": 16,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 18.85906168619792,
+        "backward_ms": 20.618413085937494,
+        "forward_backward_ms": 39.477474772135416
+      },
+      "custom": {
+        "forward_ms": 4.089615885416666,
+        "backward_ms": 25.95346516927083,
+        "forward_backward_ms": 30.0430810546875
+      },
+      "speedup": {
+        "forward": 5.141973354046574,
+        "backward": 0.8126833419609656,
+        "forward_backward": 1.3126577636096999
+      },
+      "std": {
+        "forward_speedup": 1.7811916194296487,
+        "backward_speedup": 0.5974843370070569,
+        "forward_backward_speedup": 0.4841748032146798
+      },
+      "batch_info": {
+        "num_graphs": 128,
+        "total_nodes": 2979,
+        "total_edges": 6406,
+        "avg_nodes_per_graph": 23.2734375,
+        "avg_edges_per_graph": 50.046875
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:35:03.560501"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 3,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 3.966804097493489,
+        "backward_ms": 1.8126093546549473,
+        "forward_backward_ms": 5.779413452148437
+      },
+      "custom": {
+        "forward_ms": 1.3302527872721355,
+        "backward_ms": 2.6297382609049476,
+        "forward_backward_ms": 3.959991048177083
+      },
+      "speedup": {
+        "forward": 2.9819398095698086,
+        "backward": 0.6961449452205372,
+        "forward_backward": 1.4645989454184563
+      },
+      "std": {
+        "forward_speedup": 0.03330784678957347,
+        "backward_speedup": 0.07775729969902219,
+        "forward_backward_speedup": 0.08702192080630641
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:35:17.360831"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 3,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 3.8447383626302085,
+        "backward_ms": 1.8402714029947915,
+        "forward_backward_ms": 5.685009765625
+      },
+      "custom": {
+        "forward_ms": 1.3233971150716146,
+        "backward_ms": 2.2653382364908854,
+        "forward_backward_ms": 3.5887353515625002
+      },
+      "speedup": {
+        "forward": 2.9052748089778127,
+        "backward": 0.8123749867019865,
+        "forward_backward": 1.584151552493014
+      },
+      "std": {
+        "forward_speedup": 0.010731883260461237,
+        "backward_speedup": 0.002458549571442357,
+        "forward_backward_speedup": 0.007441879500545093
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:35:31.113722"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 8,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 9.437436319986979,
+        "backward_ms": 4.250577596028646,
+        "forward_backward_ms": 13.688013916015626
+      },
+      "custom": {
+        "forward_ms": 1.7935142517089844,
+        "backward_ms": 7.476886749267578,
+        "forward_backward_ms": 9.270401000976562
+      },
+      "speedup": {
+        "forward": 5.270189963680573,
+        "backward": 0.5875594357603943,
+        "forward_backward": 1.5109677630407787
+      },
+      "std": {
+        "forward_speedup": 0.2454719068546023,
+        "backward_speedup": 0.11283070670102145,
+        "forward_backward_speedup": 0.23712244768188367
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:35:48.176493"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 8,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 9.312589518229165,
+        "backward_ms": 4.151747233072918,
+        "forward_backward_ms": 13.464336751302085
+      },
+      "custom": {
+        "forward_ms": 1.759470520019531,
+        "backward_ms": 11.239595031738281,
+        "forward_backward_ms": 12.999065551757814
+      },
+      "speedup": {
+        "forward": 5.318908969018476,
+        "backward": 0.41803925919257806,
+        "forward_backward": 1.1324093985530521
+      },
+      "std": {
+        "forward_speedup": 0.3712315919323084,
+        "backward_speedup": 0.15286562045200291,
+        "forward_backward_speedup": 0.3596018550349818
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:36:06.042433"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 16,
+      "hidden_dim": 32
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 18.1473486328125,
+        "backward_ms": 9.652340494791668,
+        "forward_backward_ms": 27.799689127604168
+      },
+      "custom": {
+        "forward_ms": 2.587188924153646,
+        "backward_ms": 24.723321329752604,
+        "forward_backward_ms": 27.310510253906248
+      },
+      "speedup": {
+        "forward": 7.11916095519974,
+        "backward": 0.39227557478832425,
+        "forward_backward": 1.0252962154855394
+      },
+      "std": {
+        "forward_speedup": 0.8344662309170305,
+        "backward_speedup": 0.01999589667875624,
+        "forward_backward_speedup": 0.07994391643724519
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:36:30.196817"
+  },
+  {
+    "config": {
+      "dataset": "zinc",
+      "batch_size": 256,
+      "num_layers": 16,
+      "hidden_dim": 64
+    },
+    "results": {
+      "pyg": {
+        "forward_ms": 18.23939982096354,
+        "backward_ms": 9.723880615234375,
+        "forward_backward_ms": 27.96328043619792
+      },
+      "custom": {
+        "forward_ms": 2.8911130269368486,
+        "backward_ms": 24.79191431681315,
+        "forward_backward_ms": 27.683027343750002
+      },
+      "speedup": {
+        "forward": 6.548665885624362,
+        "backward": 0.39337371249618486,
+        "forward_backward": 1.0156543599922954
+      },
+      "std": {
+        "forward_speedup": 1.196577117318665,
+        "backward_speedup": 0.014895100238034772,
+        "forward_backward_speedup": 0.06757925651181747
+      },
+      "batch_info": {
+        "num_graphs": 256,
+        "total_nodes": 5923,
+        "total_edges": 12736,
+        "avg_nodes_per_graph": 23.13671875,
+        "avg_edges_per_graph": 49.75
+      },
+      "num_repeats": 3
+    },
+    "timestamp": "2025-11-19T11:36:54.771591"
+  }
+]
